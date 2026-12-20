@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
+    <title>Klivio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-['Mountains_of_Christmas',sans-serif]">
+    <header class="bg-[#B91C1C] w-screen h-[80px] flex justify-between items-center p-[25px]">
+        <div class="flex justify-between items-center w-auto lg:w-[20%] flex-row gap-[25px] lg:gap-0">
+            <img src="images/logo.png" alt="logo klivio" class="w-[84px] h-[31px]">
+            <a href="#" class="hidden lg:block text-white font-medium no-underline">Les formations</a>
+        </div>
+        <div id="recherche" class="hidden lg:flex items-center justify-between text-white border border-white rounded-[7px] w-[300px] xl:w-[525px] h-[43px] p-[10px]">
+            <input type="search" placeholder="Rechercher" class="hidden lg:block border-none outline-none bg-transparent font-medium text-[15px] w-full p-[5px] placeholder:text-white">
+
+            <svg viewBox="0 0 24 24" width="22.06" height="24" fill="none" stroke="currentColor" stroke-width="2" class="hidden lg:block self-center">
+                <circle cx="11" cy="11" r="9" />
+                <line x1="17" y1="17" x2="24" y2="24" />
+            </svg>
+        </div>
+        <div class="hidden lg:flex flex-row justify-around gap-[15px]">
+            <a href="#" id="connexion" class="px-[30px] py-[14px] text-[15px] rounded-[5px] no-underline font-medium text-[#B91C1C] bg-white">Connexion</a>
+            <a href="#" id="inscription" class="px-[30px] py-[14px] text-[15px] rounded-[5px] no-underline font-medium text-white bg-[#166534]">Inscription</a>
+        </div>
+        <svg class="flex self-center lg:hidden" width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 12V10H18V12H0ZM0 7V5H18V7H0ZM0 2V0H18V2H0Z" fill="#FEF7FF"/>
+        </svg>
+    </header>
+    <section class="w-screen h-[425px] gap-[30px] bg-[linear-gradient(to_right,#B91C1CB3,#166534B3),url('images/bg-header.png')] bg-cover bg-center flex justify-center items-center flex-col text-center">
+        <h2 class="text-[32px] lg:text-[48px] uppercase text-[#FFF8F0] mx-[50px] my-[5px] font-extrabold">Klivio, l'allié de votre progression</h2>
+        <p class="font-medium text-[20px] uppercase text-[#FFF8F0] mx-[50px] my-[5px]">Les meilleures formations sur le développement personnel</p>
+        <a href="#" class="flex items-center justify-center bg-[#B91C1C] font-medium px-[30px] py-[14px] text-[15px] rounded-[5px] text-[#FFF8F0] no-underline">En savoir plus</a>
+    </section>
+    <section class="bg-[#FFF8F0] h-auto pb-[10px]">
+        <h2 class="text-[#1F2937] text-[30px] lg:text-[36px] mx-5 lg:mx-[97px] mb-5 pt-[65px] font-extrabold text-center lg:text-left">Les formations populaires</h2>
+        <div class="flex flex-col lg:flex-row items-center lg:items-start justify-evenly gap-8 lg:gap-0 lg:h-[450px]">
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+                <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+                <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-[#B91C1C] p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                    <span class="text-white text-[20px] font-bold">15.99 €</span>
+                    <span class="text-white font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+                </div>
+                <h3 class="text-[#1F2937] font-bold text-[24px] mt-5 lg:mt-2 mb-2">Parler en public</h3>
+                <p class="text-[#1F2937] font-normal text-base my-2">Sonia Lefèvre | Coach prise de parole</p>
+                <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                </div>
+                <p class="text-[#1F2937] font-normal text-base my-2">Gagnez en aisance et captez votre auditoire</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-[#B91C1C] p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-white text-[20px] font-bold">15.99 €</span>
+                <span class="text-white font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-[#1F2937] font-bold text-[24px] mt-5 lg:mt-2 mb-2">Gérer le stress</h3>
+            <p class="text-[#1F2937] font-normal text-base my-2">Lucie Garnier | Formatrice</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1" opacity="0.3">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-[#1F2937] font-normal text-base my-2">Apprenez à rester serein face aux défis</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-[#B91C1C] p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-white text-[20px] font-bold">15.99 €</span>
+                <span class="text-white font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-[#1F2937] font-bold text-[24px] mt-5 lg:mt-2 mb-2">Travailler en équipe</h3>
+            <p class="text-[#1F2937] font-normal text-base my-2">David Moreau | Expert</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-[#1F2937] font-normal text-base my-2">Collaborez efficacement, même à distance</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-[#B91C1C] p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-white text-[20px] font-bold">15.99 €</span>
+                <span class="text-white font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-[#1F2937] font-bold text-[24px] mt-5 lg:mt-2 mb-2">Gérer son temps</h3>
+            <p class="text-[#1F2937] font-normal text-base my-2">Claire Dumas | Coach organisation</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1" opacity="0.3">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-[#1F2937] font-normal text-base my-2">Optimisez vos journées et gagnez en efficacité</p>
+            </div>
+        </div>
+        <div class="flex flex-col items-center justify-center mt-8 lg:mt-0">
+            <a href="#" class="px-[20px] py-[11px] text-[15px] no-underline text-white bg-[#B91C1C] rounded-[7px] font-medium mt-5 lg:mt-0 mb-[50px]">Voir plus de formations</a>
+        </div>
+    </section>
+    <section class="bg-[#166534] flex flex-col justify-center items-center w-full">
+        <h2 class="text-white font-extrabold text-[30px] lg:text-[36px] mx-5 lg:mx-[97px] mb-5 pt-[85px] text-center lg:text-left w-[90%] lg:w-auto self-center lg:self-start">Les formations récentes</h2>
+        <div class="flex flex-col lg:flex-row items-center lg:items-start justify-evenly gap-8 lg:gap-0 w-full h-auto lg:h-[450px]">
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+                <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+                <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-white p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                    <span class="text-[#166534] text-[20px] font-bold">15.99 €</span>
+                    <span class="text-[#166534] font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+                </div>
+                <h3 class="text-white font-bold text-[24px] mt-5 lg:mt-2 mb-2">Mieux communiquer</h3>
+                <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Julien Martel | Coach en comm.</p>
+                <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                </div>
+                <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Améliorez vos échanges et votre impact relationnel</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-white p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-[#166534] text-[20px] font-bold">15.99 €</span>
+                <span class="text-[#166534] font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-white font-bold text-[24px] mt-5 lg:mt-2 mb-2">Maîtriser ses émotions</h3>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Amel Benali | Psy. du travail</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Développez calme et intelligence émotionnelle</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-white p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-[#166534] text-[20px] font-bold">15.99 €</span>
+                <span class="text-[#166534] font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-white font-bold text-[24px] mt-5 lg:mt-2 mb-2">Résoudre les problèmes</h3>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Thomas Rivière | Expert</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1" opacity="0.3">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Analysez, décidez et trouvez des solutions durables</p>
+            </div>
+            <div class="relative mt-[40px] w-[280px] lg:w-[340px] h-auto flex flex-col">
+            <img src="images/img-course.png" alt="image verte pomme" class="w-[280px] h-[200px] lg:w-[340px] lg:h-[220px]">
+            <div class="absolute right-[15px] top-[200px] lg:top-[220px] -translate-y-1/2 rounded-full bg-white p-2 shadow-[0_4px_12px_rgba(0,0,0,0.25)] whitespace-nowrap flex justify-center items-center">
+                <span class="text-[#166534] text-[20px] font-bold">15.99 €</span>
+                <span class="text-[#166534] font-normal text-[10px] ml-[6px] line-through opacity-80">60 €</span>
+            </div>
+            <h3 class="text-white font-bold text-[24px] mt-5 lg:mt-2 mb-2">Leadership positif</h3>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Marc Nguyen | Consultant</p>
+            <div class="flex w-auto lg:w-[160px] h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1" opacity="0.3">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-white font-normal text-base my-2 w-[90%] lg:w-auto">Inspirez, motivez et fédérez votre équipe</p>
+            </div>
+        </div>
+        <div class="flex flex-col items-center justify-center mt-8 lg:mt-0">
+            <a href="#" class="px-[20px] py-[11px] text-[15px] no-underline text-[#166534] bg-white rounded-[7px] font-medium mt-[45px] lg:mt-0 mb-[50px] lg:mb-[70px]">Voir plus de formations</a>
+        </div>
+    </section>
+    <section class="w-full h-auto lg:h-[597px]">
+        <div class="flex w-full justify-center items-center">
+            <h2 class="text-[#1F2937] font-black text-[30px] lg:text-[40px] pt-[70px] uppercase text-center">Avis clients</h2>
+        </div>
+        <div class="flex flex-col lg:flex-row items-center justify-center">
+        <div class="w-full lg:w-1/2 flex flex-col items-center lg:items-start p-[30px] lg:p-0 lg:ml-[150px] lg:mt-[80px] lg:mr-[30px]">
+            <img src="images/juliette.png" alt="une femme blonde aux yeux bleus avec une chemise couleur moutarde" class="w-[139px] h-[139px] rounded-full object-cover">
+            <h3 class="text-[#1F2937] font-bold text-[24px]">Juliette</h3>
+            <div class="flex w-auto h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-black font-normal text-base leading-[35px]">J'ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m'ont permis d'appliquer immédiatement les notions. L'interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
+        </div>
+        <div class="w-full lg:w-1/2 flex flex-col items-center lg:items-start p-[30px] lg:p-0 lg:mr-[150px] lg:mt-[80px] lg:ml-[30px]">
+            <img src="images/camille.png" alt="une femme aux cheveux courts brune avec un chapeau marron" class="w-[139px] h-[139px] rounded-full object-cover">
+            <h3 class="text-[#1F2937] font-bold text-[24px]">Camille</h3>
+            <div class="flex w-auto h-[30px] my-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC700" stroke="#E59400" stroke-width="1">
+                    <path 
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" 
+                    fill="#FFCC00" 
+                    stroke="#FFCC00" 
+                    stroke-width="1.8" 
+                    stroke-linejoin="round"
+                    />
+                </svg>
+            </div>
+            <p class="text-black font-normal text-base leading-[35px]">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+        </div>
+        </div>
+    </section>
+    <section class="bg-[#F5F5F5] lg:h-[641px] flex flex-col lg:flex-row">
+        <div class="w-full lg:w-1/2 flex flex-col">
+            <div class="flex w-[90%] lg:w-auto self-center lg:self-auto justify-center lg:justify-start lg:ml-[98px]">
+                <h2 class="text-[#1F2937] font-black text-[30px] lg:text-[40px] mt-[30px] lg:mt-[79px] uppercase text-center lg:text-left">Les avantages Klivio</h2>
+            </div>
+            <div class="flex flex-col self-center lg:self-auto w-[90%] lg:w-auto gap-[25px] lg:gap-0 mt-[50px] mb-5 lg:mb-0">
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+<path d="M21.225 19.3517L21.225 8.85073L10.5725 8.85088M21.225 8.85073L8.85058 21.2251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Suivi de sa progression</p>
+            </div>
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="25" height="22" viewBox="0 0 25 22" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M12.947 19.5952L13.8749 18.5553C15.0133 17.2794 17.0559 17.4452 17.9736 18.8881C18.8285 20.2322 20.6857 20.487 21.871 19.4228L23.5528 17.9128M1 19.879L6.45748 18.7793C6.7472 18.721 7.01322 18.5783 7.22215 18.3693L19.4392 6.14547C20.025 5.5594 20.0246 4.60941 19.4384 4.02384L16.8503 1.43874C16.2643 0.853406 15.3148 0.853804 14.7293 1.43963L2.51095 13.6647C2.30244 13.8733 2.16006 14.1388 2.10163 14.4279L1 19.879Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Exercices et QCM pour la mise en pratique</p>
+            </div>
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="22" height="25" viewBox="0 0 22 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M1 16.2555L1 20.8656C1 21.5643 1.26339 22.2344 1.73223 22.7284C2.20107 23.2225 2.83696 23.5 3.5 23.5H18.5C19.163 23.5 19.7989 23.2225 20.2678 22.7284C20.7366 22.2344 21 21.5643 21 20.8656V16.2555M11.0014 1V15.9281M5.28711 10.2241L11.0014 15.9281L16.7157 10.2241" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Possibilité de télécharger/imprimer les formations</p>
+            </div>
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="23" height="22" viewBox="0 0 23 22" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M7.463 7.04009L1.48375 7.90893C1.02185 7.97604 0.837423 8.54367 1.17165 8.86946L5.49828 13.0869C5.631 13.2163 5.69157 13.4027 5.66024 13.5853L4.63886 19.5404C4.55996 20.0004 5.0428 20.3513 5.45593 20.1341L10.8039 17.3224C10.968 17.2362 11.164 17.2362 11.328 17.3224L16.676 20.1341C17.0892 20.3513 17.572 20.0004 17.4931 19.5404L16.4717 13.5853C16.4404 13.4027 16.501 13.2163 16.6337 13.0869L20.9603 8.86946C21.2946 8.54367 21.1101 7.97604 20.6482 7.90893L14.669 7.04009C14.4856 7.01344 14.327 6.89824 14.245 6.73203L11.571 1.31391C11.3644 0.895364 10.7676 0.895364 10.561 1.31391L7.88701 6.73203C7.80498 6.89824 7.64642 7.01344 7.463 7.04009Z" stroke-width="2" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Contenu qualitatif et vérifié</p>
+            </div>
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="28" height="25" viewBox="0 0 28 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M23.5058 12.25C23.5058 18.4632 18.4677 23.5 12.2529 23.5C6.0381 23.5 1 18.4632 1 12.25C1 6.0368 6.0381 1 12.2529 1C16.4181 1 20.0547 3.26237 22.0004 6.625M20.4189 13.4846L23.2321 10.6721L26.0453 13.4846M16.4688 15.3177L12.25 13.9114V8.03125" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Suivi en autonomie, 24h/24, 7j/7</p>
+            </div>
+            <div class="flex flex-row items-center lg:ml-[98px] lg:mt-[25px] lg:mr-[35px]">
+                <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M6.625 9.54324V9.4375M12.25 9.54324V9.4375M17.875 9.54324V9.4375M15.3071 17.6304L12.25 23.5L9.4375 17.6304H3.8125C2.2592 17.6304 1 16.3712 1 14.8179V3.8125C1 2.2592 2.2592 1 3.8125 1H20.6875C22.2408 1 23.5 2.2592 23.5 3.8125V14.8179C23.5 16.3712 22.2408 17.6304 20.6875 17.6304H15.3071Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#44DD8A"/>
+                </svg>
+                <p class="text-black font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Espaces d'échanges dédiés pour poser ses questions sur les formations</p>
+            </div>
+            </div>
+        </div>
+        <div class="flex items-center justify-center w-full lg:w-1/2 mb-10 lg:mb-0 lg:ml-[50px] xl:ml-[150px]">
+            <img src="images/avantages.png" alt="femme brune qui travaille sur son ordinateur" class="w-[280px] h-[200px] lg:w-full lg:max-w-[785px] lg:h-auto">
+        </div>
+    </section>
+    <section class="bg-[#166534] lg:h-[641px] flex flex-col lg:flex-row items-center">
+        <div class="order-2 lg:order-none flex items-center justify-center w-full lg:w-1/2 lg:ml-[100px]">
+            <img src="images/become-author.png" alt="vu du plafond sur un bureau avec un ordi dans un appel visio et un carnet avec une main qui prend des notes" class="w-[280px] h-[200px] lg:w-full lg:max-w-[785px] lg:h-auto">
+        </div>
+        <div class="contents lg:block lg:w-1/2 lg:mr-[100px] lg:px-[50px]">
+            <div class="order-1 lg:order-none w-[90%] lg:w-auto">
+                <h2 class="text-white font-black text-[30px] lg:text-[40px] my-[30px] lg:mt-[79px] lg:mb-0 uppercase text-center lg:text-left">Créez vos formations <span class="hidden lg:inline">avec Klivio</span></h2>
+            </div>
+            <div class="order-3 lg:order-none flex flex-col self-center lg:self-auto w-[90%] lg:w-auto mt-[50px] mb-5 lg:mb-0 leading-[30px] lg:leading-normal">
+            <div class="flex flex-row items-center mt-[25px]">
+                <svg width="25" height="27" viewBox="0 0 25 27" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M6.99016 23.1274C6.46577 23.3007 6.18115 23.8663 6.35445 24.3907C6.52776 24.9151 7.09335 25.1997 7.61774 25.0264L7.30395 24.0769L6.99016 23.1274ZM14.5777 24.5577L14.4878 23.5617V23.5617L14.5777 24.5577ZM18.942 23.5962L19.3775 24.4963V24.4963L18.942 23.5962ZM23.1122 19.8351L22.3377 19.2024V19.2024L23.1122 19.8351ZM20.26 17.4817L20.9641 18.1919V18.1919L20.26 17.4817ZM18.3394 19.3859L19.0435 20.096V20.096L18.3394 19.3859ZM13.123 19.2308C12.5707 19.2308 12.123 19.6785 12.123 20.2308C12.123 20.7831 12.5707 21.2308 13.123 21.2308V20.2308V19.2308ZM22.6687 17.2453L22.1173 18.0795V18.0795L22.6687 17.2453ZM8.78002 16.6144L9.22417 17.5104H9.22417L8.78002 16.6144ZM14.0001 16.141L14.2611 15.1757H14.2611L14.0001 16.141ZM16.0386 16.6922L15.7776 17.6575H15.7776L16.0386 16.6922ZM16.6845 19.1036L15.9804 18.3934L15.9804 18.3934L16.6845 19.1036ZM14.8435 19.5206C14.4513 19.9095 14.4486 20.5426 14.8374 20.9348C15.2263 21.327 15.8594 21.3298 16.2516 20.9409L15.5476 20.2308L14.8435 19.5206ZM7.30395 24.0769L7.61774 25.0264C7.78803 24.9701 8.11025 24.9399 8.64271 24.9775C9.15483 25.0137 9.7504 25.1024 10.4233 25.2072C11.7108 25.4077 13.3052 25.6767 14.6677 25.5536L14.5777 24.5577L14.4878 23.5617C13.4256 23.6577 12.1106 23.4459 10.731 23.231C10.0704 23.1282 9.39303 23.0256 8.78377 22.9825C8.19486 22.9409 7.54724 22.9433 6.99016 23.1274L7.30395 24.0769ZM14.5777 24.5577L14.6677 25.5536C16.554 25.3833 17.4492 25.4293 19.3775 24.4963L18.942 23.5962L18.5065 22.696C16.9636 23.4425 16.448 23.3847 14.4878 23.5617L14.5777 24.5577ZM18.942 23.5962L19.3775 24.4963C21.1095 23.6584 22.8406 21.7481 23.8866 20.4677L23.1122 19.8351L22.3377 19.2024C21.282 20.4947 19.7961 22.072 18.5065 22.696L18.942 23.5962ZM20.26 17.4817L19.5559 16.7716L17.6354 18.6757L18.3394 19.3859L19.0435 20.096L20.9641 18.1919L20.26 17.4817ZM16.2821 20.2308V19.2308H13.123V20.2308V21.2308H16.2821V20.2308ZM18.3394 19.3859L17.6354 18.6757C17.2779 19.0301 16.7913 19.2308 16.2821 19.2308V20.2308V21.2308C17.3162 21.2308 18.3097 20.8236 19.0435 20.096L18.3394 19.3859ZM22.6687 17.2453L23.2201 16.411C22.0689 15.6501 20.5365 15.7994 19.5559 16.7716L20.26 17.4817L20.9641 18.1919C21.2704 17.8882 21.7543 17.8396 22.1173 18.0795L22.6687 17.2453ZM23.1122 19.8351L23.8866 20.4677C24.9615 19.1519 24.5567 17.2944 23.2201 16.411L22.6687 17.2453L22.1173 18.0795C22.55 18.3655 22.6011 18.88 22.3377 19.2024L23.1122 19.8351ZM1.96984 15.4231V16.4231H5.84919V15.4231V14.4231H1.96984V15.4231ZM6.81903 16.3846H5.81903V25.0385H6.81903H7.81903V16.3846H6.81903ZM5.84919 26V25H1.96984V26V27H5.84919V26ZM1 25.0385H2V16.3846H1H0V25.0385H1ZM1.96984 26V25C1.97093 25 1.97467 25.0004 1.97905 25.0022C1.98279 25.0038 1.98574 25.0059 1.98812 25.0082C1.9905 25.0106 1.99349 25.0144 1.99601 25.0203C1.99883 25.0269 2 25.0338 2 25.0385H1H0C0 26.1299 0.890051 27 1.96984 27V26ZM6.81903 25.0385H5.81903C5.81903 25.0338 5.8202 25.0269 5.82302 25.0203C5.82554 25.0144 5.82852 25.0106 5.83091 25.0082C5.83329 25.0059 5.83624 25.0038 5.83998 25.0022C5.84436 25.0004 5.8481 25 5.84919 25V26V27C6.92898 27 7.81903 26.1299 7.81903 25.0385H6.81903ZM5.84919 15.4231V16.4231C5.8481 16.4231 5.84436 16.4227 5.83998 16.4208C5.83623 16.4193 5.83329 16.4172 5.83091 16.4148C5.82852 16.4125 5.82554 16.4087 5.82302 16.4027C5.8202 16.3961 5.81903 16.3893 5.81903 16.3846H6.81903H7.81903C7.81903 15.2932 6.92898 14.4231 5.84919 14.4231V15.4231ZM1.96984 15.4231V14.4231C0.890047 14.4231 0 15.2932 0 16.3846H1H2C2 16.3893 1.99883 16.3961 1.99601 16.4027C1.99349 16.4087 1.99051 16.4125 1.98812 16.4148C1.98574 16.4172 1.98279 16.4193 1.97905 16.4208C1.97467 16.4227 1.97093 16.4231 1.96984 16.4231V15.4231ZM7.30395 17.3462L7.74809 18.2421L9.22417 17.5104L8.78002 16.6144L8.33588 15.7185L6.8598 16.4502L7.30395 17.3462ZM11.8161 15.9038V16.9038H12.2138V15.9038V14.9038H11.8161V15.9038ZM14.0001 16.141L13.7391 17.1063L15.7776 17.6575L16.0386 16.6922L16.2996 15.7269L14.2611 15.1757L14.0001 16.141ZM16.6845 19.1036L15.9804 18.3934L14.8435 19.5206L15.5476 20.2308L16.2516 20.9409L17.3886 19.8137L16.6845 19.1036ZM16.0386 16.6922L15.7776 17.6575C16.1195 17.75 16.2169 18.159 15.9804 18.3934L16.6845 19.1036L17.3886 19.8137C18.7318 18.482 18.113 16.2172 16.2996 15.7269L16.0386 16.6922ZM12.2138 15.9038V16.9038C12.7291 16.9038 13.2421 16.972 13.7391 17.1063L14.0001 16.141L14.2611 15.1757C13.5938 14.9952 12.9053 14.9038 12.2138 14.9038V15.9038ZM8.78002 16.6144L9.22417 17.5104C10.0285 17.1116 10.916 16.9038 11.8161 16.9038V15.9038V14.9038C10.6083 14.9038 9.41685 15.1826 8.33588 15.7185L8.78002 16.6144ZM19.4269 8.69231H18.4269C18.4269 10.2561 17.1459 11.5385 15.5476 11.5385V12.5385V13.5385C18.2342 13.5385 20.4269 11.3769 20.4269 8.69231H19.4269ZM15.5476 12.5385V11.5385C13.9492 11.5385 12.6682 10.2561 12.6682 8.69231H11.6682H10.6682C10.6682 11.3769 12.8609 13.5385 15.5476 13.5385V12.5385ZM11.6682 8.69231H12.6682C12.6682 7.12851 13.9492 5.84615 15.5476 5.84615V4.84615V3.84615C12.8609 3.84615 10.6682 6.00777 10.6682 8.69231H11.6682ZM15.5476 4.84615V5.84615C17.1459 5.84615 18.4269 7.12851 18.4269 8.69231H19.4269H20.4269C20.4269 6.00777 18.2342 3.84615 15.5476 3.84615V4.84615ZM11.6682 8.69231V7.69231C10.0699 7.69231 8.78887 6.40996 8.78887 4.84615H7.78887H6.78887C6.78887 7.5307 8.98155 9.69231 11.6682 9.69231V8.69231ZM7.78887 4.84615H8.78887C8.78887 3.28235 10.0699 2 11.6682 2V1V0C8.98155 0 6.78887 2.16161 6.78887 4.84615H7.78887ZM11.6682 1V2C13.2666 2 14.5476 3.28235 14.5476 4.84615H15.5476H16.5476C16.5476 2.16161 14.3549 0 11.6682 0V1Z" fill="white"/>
+                </svg>
+                <p class="text-white font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Commission unique, au pourcentage sur les ventes</p>
+            </div>
+            <div class="flex flex-row items-center mt-[25px]">
+                <svg width="27" height="23" viewBox="0 0 27 23" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M2.75672 2.83173C3.88188 1.7069 5.40773 1.07501 6.99872 1.07501C8.5897 1.07501 10.1156 1.7069 11.2407 2.83173L12.9987 4.58823L14.7567 2.83173C15.3102 2.25867 15.9723 1.80157 16.7043 1.48712C17.4363 1.17267 18.2236 1.00715 19.0203 1.00023C19.817 0.993304 20.6071 1.14511 21.3444 1.4468C22.0818 1.74848 22.7517 2.194 23.3151 2.75736C23.8784 3.32071 24.324 3.99063 24.6256 4.728C24.9273 5.46538 25.0791 6.25546 25.0722 7.05214C25.0653 7.84881 24.8998 8.63613 24.5853 9.36816C24.2709 10.1002 23.8138 10.7622 23.2407 11.3157L12.9987 21.5592L2.75672 11.3157C1.63189 10.1906 1 8.66471 1 7.07373C1 5.48274 1.63189 3.95689 2.75672 2.83173V2.83173Z" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+                </svg>
+                <p class="text-white font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Mise en avant sur la plateforme</p>
+            </div>
+            <div class="flex flex-row items-center mt-[25px]">
+                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" class="svgg shrink-0">
+                    <path d="M4 17.5L9.25 22M3.25 17.5L18.0392 2.19428C19.6316 0.601908 22.2133 0.601905 23.8057 2.19428C25.3981 3.78665 25.3981 6.36841 23.8057 7.96078L8.5 22.75L1 25L3.25 17.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+                </svg>
+                <p class="text-white font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Contrôle total sur le cours : contenu, prix</p>
+            </div>
+            <div class="flex flex-row items-start mt-[25px]">
+                <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M14.3454 2.64534C13.811 0.451554 10.689 0.451554 10.1546 2.64534C10.0748 2.97499 9.91835 3.28115 9.69789 3.5389C9.47743 3.79665 9.19923 3.99871 8.88593 4.12863C8.57262 4.25856 8.23307 4.31267 7.8949 4.28658C7.55673 4.26049 7.2295 4.15493 6.93983 3.97848C5.0104 2.80284 2.80252 5.01069 3.97818 6.94009C4.73758 8.18605 4.06396 9.8117 2.64642 10.1562C0.451194 10.6892 0.451194 13.8125 2.64642 14.3441C2.97616 14.424 3.28238 14.5806 3.54013 14.8013C3.79789 15.0219 3.99989 15.3003 4.12969 15.6137C4.25949 15.9272 4.31343 16.2669 4.2871 16.6051C4.26077 16.9434 4.15492 17.2707 3.97818 17.5603C2.80252 19.4897 5.0104 21.6975 6.93983 20.5219C7.22945 20.3451 7.55671 20.2393 7.89497 20.213C8.23323 20.1866 8.57293 20.2406 8.8864 20.3704C9.19987 20.5002 9.47825 20.7022 9.69888 20.9599C9.91951 21.2177 10.0761 21.5239 10.156 21.8536C10.689 24.0488 13.8124 24.0488 14.344 21.8536C14.4241 21.524 14.5809 21.218 14.8016 20.9605C15.0223 20.7029 15.3006 20.501 15.614 20.3713C15.9274 20.2415 16.2669 20.1875 16.6051 20.2137C16.9433 20.2398 17.2705 20.3454 17.5602 20.5219C19.4896 21.6975 21.6975 19.4897 20.5218 17.5603C20.3454 17.2706 20.2398 16.9434 20.2136 16.6052C20.1875 16.267 20.2414 15.9275 20.3712 15.6141C20.501 15.3007 20.7028 15.0224 20.9604 14.8017C21.218 14.5811 21.524 14.4243 21.8536 14.3441C24.0488 13.8111 24.0488 10.6878 21.8536 10.1562C21.5238 10.0764 21.2176 9.91972 20.9599 9.6991C20.7021 9.47847 20.5001 9.20009 20.3703 8.88663C20.2405 8.57316 20.1866 8.23347 20.2129 7.89521C20.2392 7.55696 20.3451 7.2297 20.5218 6.94009C21.6975 5.01069 19.4896 2.80284 17.5602 3.97848C17.2706 4.15523 16.9433 4.26107 16.605 4.2874C16.2668 4.31373 15.9271 4.2598 15.6136 4.12999C15.3001 4.00019 15.0217 3.7982 14.8011 3.54045C14.5805 3.2827 14.4239 2.97648 14.344 2.64674L14.3454 2.64534ZM14.75 12.25C14.75 13.6307 13.6307 14.75 12.25 14.75C10.8693 14.75 9.75 13.6307 9.75 12.25C9.75 10.8693 10.8693 9.75 12.25 9.75C13.6307 9.75 14.75 10.8693 14.75 12.25Z" stroke-width="2" stroke="white"/>
+                </svg>
+                <p class="text-white font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</p>
+            </div>
+            <div class="flex flex-row items-center mt-[25px]">
+                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <path d="M3.25 22.7503C3.68045 22.2682 6.57231 19.997 8.00969 18.8774C8.5332 18.4696 9.17534 18.2503 9.83892 18.2503C11.4435 18.2503 14.5355 18.2503 16.1478 18.2503C16.8192 18.2503 17.4677 18.479 18.0082 18.8771C19.8642 20.2444 21.6041 21.2632 23.5 22.7503M5.5 25H20.5C22.9853 25 25 22.9853 25 20.5V5.5C25 3.01472 22.9853 1 20.5 1H5.5C3.01472 1 1 3.01472 1 5.5V20.5C1 22.9853 3.01472 25 5.5 25ZM17.2982 9.59005C17.2982 7.30066 15.3655 5.4301 13 5.4301C10.6345 5.4301 8.70181 7.30066 8.70181 9.59005C8.70181 11.8794 10.6345 13.75 13 13.75C15.3655 13.75 17.2982 11.8794 17.2982 9.59005Z" stroke-width="2" stroke="white"/>
+                </svg>
+                <p class="text-white font-normal text-[20px] lg:text-2xl ml-[15px] lg:ml-[35px] w-full lg:w-auto">Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d'auteur</p>
+            </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-[#F5F5F5] lg:h-[740px] flex flex-col lg:flex-row">
+        <div class="w-full lg:w-1/2 flex flex-col">
+            <div class="flex justify-center lg:justify-start lg:ml-[98px]">
+                <h2 class="text-[#1F2937] font-black text-[30px] lg:text-[40px] mt-[50px] lg:mt-[175px] mb-5 uppercase text-center lg:text-left">À propos de Klivio</h2>
+            </div>
+            <div>
+                <div class="p-[15px] lg:p-0 lg:ml-[98px] lg:mt-[25px] lg:pr-[100px] leading-[30px]">
+                <p class="text-black font-normal text-[18px]">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
+                </div>
+                <div class="p-[15px] lg:p-0 lg:ml-[98px] lg:mt-[25px] lg:pr-[100px] leading-[30px]">
+                <p class="text-black font-normal text-[18px]">Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité  écessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une  ducation enrichissante et équitable, guidant notre mission d'offrir des pportunités d'apprentissage de qualité</p>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center justify-center w-full lg:w-1/2 h-[300px] lg:h-auto bg-[#B91C1C]">
+            <img src="images/logo.png" alt="logo de l'entreprise klivio" class="w-[214px] h-[77px] lg:w-[70%] lg:max-w-[490px] lg:h-auto">
+        </div>
+    </section>
+    <section class="w-full h-auto lg:h-[700px] px-4 lg:px-0 pb-10 lg:pb-0">
+        <div class="flex flex-col items-center justify-center">
+            <h2 class="uppercase font-black text-[30px] lg:text-[50px] mt-[50px] mb-[35px] text-[#1F2937] text-center">Nous contacter</h2>
+            <div class="hidden lg:block bg-[#166534] h-px w-[400px]"></div>
+        </div>
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-evenly w-full gap-5 lg:gap-0 mt-[30px] lg:mt-[50px]">
+            <input type="text" id="nom" name="nom" placeholder="Nom" class="bg-[#1F2937] text-white border-none w-full lg:w-[45%] h-[50px] px-[17px] text-[15px] font-normal placeholder:text-white placeholder:text-[15px]">
+            <input type="text" id="mail" name="mail" placeholder="Email" class="bg-[#1F2937] text-white border-none w-full lg:w-[45%] h-[50px] px-[17px] text-[15px] font-normal placeholder:text-white placeholder:text-[15px]">
+        </div>
+        <div class="flex justify-center items-center mt-5 lg:mt-[50px]">
+            <textarea id="msg" name="msg" placeholder="Votre message" class="bg-[#1F2937] text-white border-none p-5 resize-none w-full lg:w-[91%] h-[185px] lg:h-auto placeholder:text-white placeholder:text-[15px] placeholder:font-normal" rows="10" cols="40" placeholder="Votre message"></textarea>
+        </div>
+        <div class="flex flex-row justify-center mt-[50px]">
+            <a href="#" class="bg-[#166534] text-white border-none rounded-[5px] p-5 no-underline text-[15px] font-medium w-full lg:w-[400px] text-center">Envoyer</a>
+        </div>
+    </section>
+    <footer class="bg-[#B91C1C]">
+        <div class="h-[18px] w-full bg-[#166534]"></div>
+        <div class="flex flex-col lg:flex-row items-center lg:items-stretch lg:h-[220px] mt-10 lg:mt-[100px] pb-10 lg:pb-0">
+            <div class="w-full lg:w-1/3 flex justify-center lg:block">
+                <img src="images/logo.png" alt="logo de l'entreprise klivio" class="w-[243px] h-[87px] lg:ml-[100px] xl:ml-[280px]">
+            </div>
+            <div class="flex flex-col lg:flex-row items-center lg:items-start w-full lg:w-1/3 justify-around gap-10 lg:gap-0">
+                <div class="flex flex-col items-center lg:items-start gap-3 mt-[60px] lg:mt-0 lg:ml-[50px]">
+                    <h2 class="text-white text-[15px] font-bold mb-5">Mentions légales</h2>
+                    <a href="#" class="no-underline text-white text-[18px] font-normal">CGU</a>
+                    <a href="#" class="no-underline text-white text-[18px] font-normal">CGV</a>
+                    <a href="#" class="no-underline text-white text-[18px] font-normal">FAQ</a>
+                    <a href="#" class="no-underline text-white text-[18px] font-normal">Contact</a>
+                </div>
+                <div class="flex flex-col items-center lg:items-start gap-3 lg:ml-[50px]">
+                    <h2 class="text-white text-[15px] font-bold mb-5 self-center lg:self-start">Coordonnées</h2>
+                    <div class="flex flex-row items-center">
+                        <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                            <path d="M16.0261 8.51304C16.0261 13.5217 8.51304 20.2 8.51304 20.2C8.51304 20.2 1 13.5217 1 8.51304C1 4.3637 4.3637 1 8.51304 1C12.6624 1 16.0261 4.3637 16.0261 8.51304ZM10.9134 8.20015C10.9134 9.52563 9.83883 10.6002 8.51335 10.6002C7.18787 10.6002 6.11335 9.52563 6.11335 8.20015C6.11335 6.87467 7.18787 5.80015 8.51335 5.80015C9.83883 5.80015 10.9134 6.87467 10.9134 8.20015Z" stroke-width="2" stroke="white"/>
+                        </svg>
+                        <p class="text-white text-[18px] font-normal pl-5">1 place république, 75003 Paris</p>
+                    </div>
+                    <div class="flex flex-row items-center">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                            <path d="M18.533 16.7403C18.533 16.7403 17.3743 17.8783 17.0904 18.2119C16.6278 18.7055 16.0828 18.9386 15.3684 18.9386C15.2997 18.9386 15.2264 18.9386 15.1577 18.934C13.7975 18.8472 12.5336 18.317 11.5856 17.8646C8.99345 16.6123 6.71734 14.8344 4.82592 12.5812C3.26424 10.7028 2.22007 8.9661 1.52854 7.1014C1.10263 5.96339 0.946916 5.07674 1.01561 4.24037C1.06141 3.70564 1.26749 3.26232 1.64761 2.88298L3.20929 1.32449C3.43369 1.11426 3.67184 1 3.9054 1C4.19392 1 4.42749 1.17367 4.57404 1.31992C4.57862 1.32449 4.5832 1.32906 4.58778 1.33364C4.86714 1.59414 5.13276 1.86379 5.41212 2.15173C5.55409 2.29798 5.70064 2.44423 5.84719 2.59505L7.09745 3.84275C7.5829 4.32721 7.5829 4.7751 7.09745 5.25956C6.96464 5.3921 6.83641 5.52464 6.7036 5.65261C6.3189 6.04565 6.6211 5.74407 6.22267 6.10056C6.21351 6.1097 6.20435 6.11427 6.19977 6.12341C5.80591 6.51646 5.87919 6.90037 5.96162 7.16088C5.9662 7.17459 5.97078 7.1883 5.97536 7.20201C6.30052 7.98811 6.75849 8.7285 7.45461 9.61058L7.45919 9.61515C8.72318 11.1691 10.0559 12.3802 11.526 13.308C11.7137 13.4268 11.9061 13.5228 12.0893 13.6142C12.2541 13.6965 12.4098 13.7742 12.5426 13.8564C12.561 13.8656 12.5793 13.8793 12.5976 13.8884C12.7533 13.9661 12.8999 14.0027 13.051 14.0027C13.4311 14.0027 13.6693 13.765 13.7471 13.6873L14.6448 12.7915C14.8005 12.6361 15.0478 12.4487 15.3363 12.4487C15.6203 12.4487 15.8538 12.6269 15.9958 12.7823C16.0004 12.7869 16.0004 12.7869 16.005 12.7915L18.5284 15.3097C19.0001 15.7759 18.533 16.7403 18.533 16.7403Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+                        </svg>
+                        <p class="text-white text-[18px] font-normal pl-5">01.02.03.04.05</p>
+                    </div>
+                    <div class="flex flex-row items-center">
+                        <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                            <path d="M2.125 2.125L10 7.1875L18.4375 2.125M3.25 14.3044C2.00736 14.3044 1 13.297 1 12.0544V3.25C1 2.00736 2.00736 1 3.25 1H16.75C17.9926 1 19 2.00736 19 3.25V12.0543C19 13.297 17.9926 14.3044 16.75 14.3044H3.25Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+                        </svg>
+                        <p class="text-white text-[18px] font-normal pl-5">contact@klivio.fr</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden lg:flex w-1/5 flex-col items-end lg:mr-10 xl:mr-[150px]">
+                    <a href="#" id="connexion" class="m-[5px] px-[50px] py-[14px] text-[15px] rounded-[5px] no-underline font-medium text-[#B91C1C] bg-white">Connexion</a>
+                    <a href="#" id="inscription" class="m-[5px] px-[50px] py-[14px] text-[15px] rounded-[5px] no-underline font-medium text-white bg-[#166534]">Inscription</a>
+                </div>
+            </div>
+        </div>
+        <div class="hidden lg:flex justify-center">
+            <div class="h-[2px] bg-[#166534] w-[1550px] max-w-full"></div>
+        </div>
+        <div class="hidden lg:flex h-[200px] justify-between mt-[30px] lg:px-10 xl:px-[280px]">
+            <div class="flex items-center h-[20%]">
+                <p class="text-white font-normal text-[15px]">© Klivio -  2025</p>
+            </div>
+            <div class="flex flex-row h-[20%] items-center gap-[18px]">
+                <p class="text-white font-normal text-[15px]">Suivez - nous</p>
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" class="self-center">
+                    <path d="M30 15C30 6.7158 23.2842 0 15 0C6.7158 0 0 6.7158 0 15C0 22.0344 4.8432 27.9372 11.3766 29.5584V19.584H8.2836V15H11.3766V13.0248C11.3766 7.9194 13.6872 5.553 18.6996 5.553C19.65 5.553 21.2898 5.7396 21.9606 5.9256V10.0806C21.6066 10.0434 20.9916 10.0248 20.2278 10.0248C17.7684 10.0248 16.818 10.9566 16.818 13.3788V15H21.7176L20.8758 19.584H16.818V29.8902C24.2454 28.9932 30.0006 22.6692 30.0006 15H30Z" fill="white"/>
+                </svg>
+                <svg width="28" height="25" viewBox="0 0 28 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="self-center">
+                    <path d="M21.6579 0H25.8747L16.6621 10.5294L27.5 24.8575H19.014L12.3675 16.1675L4.76243 24.8575H0.54304L10.3968 13.5951L0 0H8.70139L14.7092 7.94291L21.6579 0ZM20.1779 22.3335H22.5145L7.43174 2.39142H4.92433L20.1779 22.3335Z" fill="white"/>
+                </svg>
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" class="self-center">
+                        <g clip-path="url(#clip0_6_272)">
+                            <path d="M15 2.70117C19.0078 2.70117 19.4824 2.71875 21.0586 2.78906C22.5234 2.85352 23.3145 3.09961 23.8418 3.30469C24.5391 3.57422 25.043 3.90234 25.5645 4.42383C26.0918 4.95117 26.4141 5.44922 26.6836 6.14648C26.8887 6.67383 27.1348 7.4707 27.1992 8.92969C27.2695 10.5117 27.2871 10.9863 27.2871 14.9883C27.2871 18.9961 27.2695 19.4707 27.1992 21.0469C27.1348 22.5117 26.8887 23.3027 26.6836 23.8301C26.4141 24.5273 26.0859 25.0313 25.5645 25.5527C25.0371 26.0801 24.5391 26.4023 23.8418 26.6719C23.3145 26.877 22.5176 27.123 21.0586 27.1875C19.4766 27.2578 19.002 27.2754 15 27.2754C10.9922 27.2754 10.5176 27.2578 8.94141 27.1875C7.47656 27.123 6.68555 26.877 6.1582 26.6719C5.46094 26.4023 4.95703 26.0742 4.43555 25.5527C3.9082 25.0254 3.58594 24.5273 3.31641 23.8301C3.11133 23.3027 2.86523 22.5059 2.80078 21.0469C2.73047 19.4648 2.71289 18.9902 2.71289 14.9883C2.71289 10.9805 2.73047 10.5059 2.80078 8.92969C2.86523 7.46484 3.11133 6.67383 3.31641 6.14648C3.58594 5.44922 3.91406 4.94531 4.43555 4.42383C4.96289 3.89648 5.46094 3.57422 6.1582 3.30469C6.68555 3.09961 7.48242 2.85352 8.94141 2.78906C10.5176 2.71875 10.9922 2.70117 15 2.70117ZM15 0C10.9277 0 10.418 0.0175781 8.81836 0.0878906C7.22461 0.158203 6.12891 0.416016 5.17969 0.785156C4.18945 1.17187 3.35156 1.68164 2.51953 2.51953C1.68164 3.35156 1.17188 4.18945 0.785156 5.17383C0.416016 6.12891 0.158203 7.21875 0.0878906 8.8125C0.0175781 10.418 0 10.9277 0 15C0 19.0723 0.0175781 19.582 0.0878906 21.1816C0.158203 22.7754 0.416016 23.8711 0.785156 24.8203C1.17188 25.8105 1.68164 26.6484 2.51953 27.4805C3.35156 28.3125 4.18945 28.8281 5.17383 29.209C6.12891 29.5781 7.21875 29.8359 8.8125 29.9062C10.4121 29.9766 10.9219 29.9941 14.9941 29.9941C19.0664 29.9941 19.5762 29.9766 21.1758 29.9062C22.7695 29.8359 23.8652 29.5781 24.8145 29.209C25.7988 28.8281 26.6367 28.3125 27.4688 27.4805C28.3008 26.6484 28.8164 25.8105 29.1973 24.8262C29.5664 23.8711 29.8242 22.7813 29.8945 21.1875C29.9648 19.5879 29.9824 19.0781 29.9824 15.0059C29.9824 10.9336 29.9648 10.4238 29.8945 8.82422C29.8242 7.23047 29.5664 6.13477 29.1973 5.18555C28.8281 4.18945 28.3184 3.35156 27.4805 2.51953C26.6484 1.6875 25.8105 1.17188 24.8262 0.791016C23.8711 0.421875 22.7813 0.164062 21.1875 0.09375C19.582 0.0175781 19.0723 0 15 0Z" fill="white"/>
+                            <path d="M15 7.29492C10.7461 7.29492 7.29492 10.7461 7.29492 15C7.29492 19.2539 10.7461 22.7051 15 22.7051C19.2539 22.7051 22.7051 19.2539 22.7051 15C22.7051 10.7461 19.2539 7.29492 15 7.29492ZM15 19.998C12.2402 19.998 10.002 17.7598 10.002 15C10.002 12.2402 12.2402 10.002 15 10.002C17.7598 10.002 19.998 12.2402 19.998 15C19.998 17.7598 17.7598 19.998 15 19.998Z" fill="white"/>
+                            <path d="M24.8086 6.99024C24.8086 7.98633 24 8.78907 23.0098 8.78907C22.0137 8.78907 21.2109 7.98047 21.2109 6.99024C21.2109 5.99414 22.0195 5.19141 23.0098 5.19141C24 5.19141 24.8086 6 24.8086 6.99024Z" fill="white"/>
+                        </g>
+                    <defs>
+                        <clipPath id="clip0_6_272">
+                            <rect width="30" height="30" fill="white"/>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" class="self-center">
+                    <path d="M27.7854 0H2.21458C1.62724 0 1.06395 0.233322 0.648637 0.648637C0.233322 1.06395 0 1.62724 0 2.21458V27.7854C0 28.3728 0.233322 28.9361 0.648637 29.3514C1.06395 29.7667 1.62724 30 2.21458 30H27.7854C28.3728 30 28.9361 29.7667 29.3514 29.3514C29.7667 28.9361 30 28.3728 30 27.7854V2.21458C30 1.62724 29.7667 1.06395 29.3514 0.648637C28.9361 0.233322 28.3728 0 27.7854 0ZM8.94167 25.5562H4.43125V11.2292H8.94167V25.5562ZM6.68333 9.24375C6.17171 9.24087 5.67239 9.08649 5.24842 8.80011C4.82444 8.51372 4.4948 8.10816 4.3011 7.63461C4.10739 7.16106 4.05831 6.64074 4.16004 6.13932C4.26177 5.6379 4.50975 5.17785 4.87269 4.81723C5.23564 4.45661 5.69727 4.21158 6.19933 4.11308C6.7014 4.01457 7.22139 4.06699 7.69369 4.26373C8.16599 4.46047 8.56942 4.79271 8.85308 5.21852C9.13674 5.64432 9.2879 6.14461 9.2875 6.65625C9.29233 6.99879 9.22814 7.3388 9.09877 7.65601C8.96939 7.97321 8.77748 8.26113 8.53446 8.50258C8.29145 8.74404 8.00231 8.9341 7.68428 9.06144C7.36625 9.18877 7.02584 9.25078 6.68333 9.24375ZM25.5667 25.5688H21.0583V17.7417C21.0583 15.4333 20.0771 14.7208 18.8104 14.7208C17.4729 14.7208 16.1604 15.7292 16.1604 17.8V25.5688H11.65V11.2396H15.9875V13.225H16.0458C16.4813 12.3438 18.0063 10.8375 20.3333 10.8375C22.85 10.8375 25.5688 12.3313 25.5688 16.7063L25.5667 25.5688Z" fill="white"/>
+                </svg>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
