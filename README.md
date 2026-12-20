@@ -1,12 +1,10 @@
 # Klivio — Intégration Web via une maquette
 
-Projet d'intégration web de la page d'accueil de Klivio (plateforme de formations en ligne), décliné en deux versions :
+Projet d'intégration web de la page d'accueil de Klivio , avec deux versions :
 - une intégration HTML / CSS fidèle à la maquette ;
 - une seconde version Tailwind CSS reprenant la même structure de contenu.
 
 ## Déploiement GitHub Pages
-
-> À compléter avant rendu (déploiement obligatoire).
 
 - Version HTML / CSS : `https://lyla-016.github.io/klivio/`
 - Version Tailwind CSS : `https://lyla-016.github.io/klivio/etape-2/`
